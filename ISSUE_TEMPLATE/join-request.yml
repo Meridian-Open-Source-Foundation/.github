@@ -1,0 +1,17 @@
+name: Join / 가입하기
+description: Join the organization in one line / 한 줄로 가입 신청
+title: "Join: "
+labels: ["join-request"]
+body:
+  - type: input
+    id: hello
+    attributes:
+      label: Say hi in one line / 한 줄 인사
+      placeholder: "Hi! I'd like to join. / 안녕하세요, 가입하고 싶어요."
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        That's all. An invitation will be sent to your GitHub account. Please do not write private information such as phone numbers or addresses.
+        이게 전부예요. GitHub 계정으로 초대가 갑니다. 전화번호·주소 같은 개인정보는 적지 마세요.

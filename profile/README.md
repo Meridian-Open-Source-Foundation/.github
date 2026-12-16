@@ -24,6 +24,26 @@ It hosts small, simple tools released as open source.
 | 🎯 **Simple is best** | Each project aims to do one job well. |
 | 🔓 **Open by default** | Projects use the MIT License unless stated otherwise in the repository. |
 
+## 📦 Projects
+
+| Project | What it does |
+|:--|:--|
+| [webcam-enhancer](https://github.com/Meridian-Open-Source-Foundation/webcam-enhancer) | Real-time webcam image correction sent to a virtual camera, with a GUI |
+| [usb-mirror](https://github.com/Meridian-Open-Source-Foundation/usb-mirror) | Android screen mirroring to a Windows PC over USB, without a capture card |
+| [omega-spatial](https://github.com/Meridian-Open-Source-Foundation/omega-spatial) | Real-time spatial audio engine in a single Python file |
+
+## 🤝 Join us
+
+**Anyone can join. No experience needed.**
+
+👉 **[Click here to join](https://github.com/Meridian-Open-Source-Foundation/.github/issues/new?template=join-request.yml)** — write one line and submit. That's it.
+
+You will get an invitation to the organization. Invitations are sent by hand, so it may take a little time.
+
+Want to help with code or docs? See [CONTRIBUTING.md](https://github.com/Meridian-Open-Source-Foundation/.github/blob/main/CONTRIBUTING.md).
+
+한국어로 써도 됩니다. 위 링크에서 한 줄만 쓰고 제출하면 가입 신청 끝!
+
 ## 👤 Team
 
 | Role | Name |
