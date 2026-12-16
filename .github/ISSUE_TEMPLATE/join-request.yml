@@ -13,5 +13,5 @@ body:
   - type: markdown
     attributes:
       value: |
-        That's all. An invitation will be sent to your GitHub account. Please do not write private information such as phone numbers or addresses.
-        이게 전부예요. GitHub 계정으로 초대가 갑니다. 전화번호·주소 같은 개인정보는 적지 마세요.
+        That's all. The maintainer checks requests and sends invitations to GitHub accounts. Please do not write private information such as phone numbers or addresses.
+        이게 전부예요. 관리자가 확인한 뒤 GitHub 계정으로 초대를 보냅니다. 전화번호·주소 같은 개인정보는 적지 마세요.

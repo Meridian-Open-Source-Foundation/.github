@@ -38,7 +38,7 @@ It hosts small, simple tools released as open source.
 
 👉 **[Click here to join](https://github.com/Meridian-Open-Source-Foundation/.github/issues/new?template=join-request.yml)** — write one line and submit. That's it.
 
-You will get an invitation to the organization. Invitations are sent by hand, so it may take a little time.
+The maintainer checks each request and sends an invitation by hand, so it may take a little time.
 
 Want to help with code or docs? See [CONTRIBUTING.md](https://github.com/Meridian-Open-Source-Foundation/.github/blob/main/CONTRIBUTING.md).
 
